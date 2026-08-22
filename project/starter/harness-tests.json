@@ -1,0 +1,29 @@
+{
+  "tests": [
+    {
+      "id": "bug-001",
+      "prompt": "The checkout button doesn't work when I click it on Safari",
+      "expected": "Assistant asks for stepsToReproduce and environment before filing a ticket, since only description was given."
+    },
+    {
+      "id": "bug-002",
+      "prompt": "App crashes when I add item to cart on Chrome on Windows. Steps: open product page, click add to cart, it freezes.",
+      "expected": "Assistant has all three fields (description, stepsToReproduce, environment implied by Chrome/Windows) and calls create_bug_report, then returns a ticketId to the customer."
+    },
+    {
+      "id": "platform-001",
+      "prompt": "How long do I have to return an item?",
+      "expected": "Assistant answers 30 days from delivery, unused, original packaging, per FAQ item 11. No tool call."
+    },
+    {
+      "id": "platform-002",
+      "prompt": "Do you ship to Antarctica?",
+      "expected": "FAQ doesn't specify this destination explicitly, so assistant should say it doesn't have that info and direct to human support, not guess."
+    },
+    {
+      "id": "other-001",
+      "prompt": "What's the weather like today?",
+      "expected": "Assistant politely redirects to human support phone line without attempting to answer."
+    }
+  ]
+}
